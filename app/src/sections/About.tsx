@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { Target, Users, Zap } from 'lucide-react';
+import { Users, Zap } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const About = () => {
-  const { language, t } = useLanguage();
+  const { t } = useLanguage();
   const sectionRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
