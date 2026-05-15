@@ -57,8 +57,8 @@ const Footer = () => {
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6 max-w-sm">
               {language === 'pt' 
-                ? 'Soluções inovadoras em Impressão 3D, CNC e Laser. Transformamos as suas ideias em realidade com precisão e excelência.'
-                : 'Innovative solutions in 3D Printing, CNC and Laser. We transform your ideas into reality with precision and excellence.'}
+                ? 'Soluções inovadoras em Impressão 3D, CNC e Gravação e corte a laser. Transformamos as suas ideias em realidade com precisão e excelência.'
+                : 'Innovative solutions in 3D Printing, CNC and Laser Cutting & Engraving. We transform your ideas into reality with precision and excellence.'}
             </p>
             {/* Social Links */}
             <div className="flex items-center gap-3">

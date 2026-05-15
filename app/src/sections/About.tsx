@@ -47,20 +47,7 @@ const About = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
             </div>
             
-            {/* Stats Overlay */}
-            <div className="absolute -bottom-6 -right-6 glass p-6 rounded-2xl border border-white/20 shadow-xl hidden sm:block animate-float">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center">
-                  <Target className="w-6 h-6 text-blue-400" />
-                </div>
-                <div>
-                  <p className="text-2xl font-bold text-white">100%</p>
-                  <p className="text-xs text-muted-foreground uppercase">
-                    {language === 'pt' ? 'Precisão Garantida' : 'Guaranteed Precision'}
-                  </p>
-                </div>
-              </div>
-            </div>
+
 
             {/* Decorative circles */}
             <div className="absolute -top-10 -left-10 w-40 h-40 bg-blue-500/10 rounded-full blur-3xl" />
