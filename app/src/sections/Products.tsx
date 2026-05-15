@@ -83,7 +83,7 @@ const Products = () => {
   const serviceLabels = {
     '3d': { label: t('services.3d.title'), color: 'bg-blue-500/20 text-blue-400 border-blue-500/30' },
     'cnc': { label: 'CNC', color: 'bg-cyan-500/20 text-cyan-400 border-cyan-500/30' },
-    'laser': { label: 'Laser', color: 'bg-blue-500/20 text-blue-400 border-blue-500/30' },
+    'laser': { label: 'Gravação e corte a laser', color: 'bg-blue-500/20 text-blue-400 border-blue-500/30' },
   };
 
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -176,7 +176,7 @@ const Products = () => {
                 : 'bg-blue-500/10 text-blue-400 hover:bg-blue-500/20'
             }`}
           >
-            Laser
+            Gravação e corte a laser
           </button>
         </div>
 
