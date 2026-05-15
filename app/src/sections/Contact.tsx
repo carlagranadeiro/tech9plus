@@ -204,7 +204,7 @@ const Contact = () => {
                     <SelectContent className="bg-card border-white/10">
                       <SelectItem value="3d">Impressão 3D</SelectItem>
                       <SelectItem value="cnc">Fresagem CNC</SelectItem>
-                      <SelectItem value="laser">Corte a Laser</SelectItem>
+                      <SelectItem value="laser">Gravação e corte a laser</SelectItem>
                       <SelectItem value="multiple">Múltiplos serviços</SelectItem>
                       <SelectItem value="other">Outro</SelectItem>
                     </SelectContent>

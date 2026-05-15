@@ -164,16 +164,16 @@ const Hero = () => {
             </div>
 
             <div className="group glass rounded-2xl p-6 hover:bg-white/10 transition-all duration-500 hover:-translate-y-2">
-              <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300 glow-accent">
-                <Layers className="w-7 h-7 text-white" />
+              <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300 glow-cyan">
+                <Sparkles className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-white mb-2">{t('services.laser.title')}</h3>
               <p className="text-sm text-muted-foreground">{t('services.laser.desc')}</p>
             </div>
 
             <div className="group glass rounded-2xl p-6 hover:bg-white/10 transition-all duration-500 hover:-translate-y-2">
-              <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300 glow-blue">
-                <Sparkles className="w-7 h-7 text-white" />
+              <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300 glow-accent">
+                <Layers className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-white mb-2">{t('services.cnc.title')}</h3>
               <p className="text-sm text-muted-foreground">{t('services.cnc.desc')}</p>
