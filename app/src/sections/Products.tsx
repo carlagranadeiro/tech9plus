@@ -29,7 +29,7 @@ const Products = () => {
       description: language === 'pt' ? 'Protótipos de peças mecânicas para testes de encaixe, funcionalidade e validação de design antes da produção em massa.' : 'Mechanical part prototypes for fit testing, functionality, and design validation before mass production.',
       service: '3d',
       icon: Box,
-      image: '/fotos/impressao3d_01.webp',
+      image: 'fotos/impressao3d_01.webp',
     },
     {
       id: 2,
@@ -38,8 +38,8 @@ const Products = () => {
       description: language === 'pt' ? 'Soluções de sinalização interna e externa usinadas em CNC para máxima durabilidade e acabamento premium.' : 'Internal and external signage solutions machined on CNC for maximum durability and premium finish.',
       service: 'cnc',
       icon: Layers,
-      image: '/fotos/real-cnc-sinalizacao.jpg',
-      video: '/fotos/video-cnc.mp4',
+      image: 'fotos/real-cnc-sinalizacao.jpg',
+      video: 'fotos/video-cnc.mp4',
     },
     {
       id: 3,
@@ -48,8 +48,8 @@ const Products = () => {
       description: language === 'pt' ? 'Gravação a laser de alta precisão em acrílico, ideal para troféus, sinalização luminosa e brindes exclusivos.' : 'High-precision laser engraving on acrylic, ideal for trophies, luminous signage and exclusive gifts.',
       service: 'laser',
       icon: Sparkles,
-      image: '/fotos/real-laser-gravacao-1-acrilico_1.webp',
-      video: '/fotos/gravação_laser_acrilico_1.mp4',
+      image: 'fotos/real-laser-gravacao-1-acrilico_1.webp',
+      video: 'fotos/gravação_laser_acrilico_1.mp4',
     },
     {
       id: 4,
@@ -58,7 +58,7 @@ const Products = () => {
       description: language === 'pt' ? 'Criação de maquetes arquitetónicas e modelos volumétricos com alto nível de detalhe através de impressão 3D.' : 'Creation of architectural models and volumetric mockups with a high level of detail through 3D printing.',
       service: '3d',
       icon: Box,
-      image: '/fotos/real-3d-maquete.jpg',
+      image: 'fotos/real-3d-maquete.jpg',
     },
     {
       id: 5,
@@ -67,7 +67,7 @@ const Products = () => {
       description: language === 'pt' ? 'Gravação e corte a laser em diversos materiais para criar peças decorativas e utilitários personalizados.' : 'Laser engraving and cutting on various materials to create decorative pieces and custom utilities.',
       service: 'laser',
       icon: Sparkles,
-      image: '/fotos/real-laser-gravacao-2.webp',
+      image: 'fotos/real-laser-gravacao-2.webp',
     },
     {
       id: 6,
@@ -76,7 +76,7 @@ const Products = () => {
       description: language === 'pt' ? 'O nosso espaço de trabalho onde a tecnologia se encontra com a criatividade para dar vida aos seus projetos.' : 'Our workspace where technology meets creativity to bring your projects to life.',
       service: 'cnc',
       icon: Layers,
-      image: '/fotos/about-workshop.jpg',
+      image: 'fotos/about-workshop.jpg',
     },
   ];
 

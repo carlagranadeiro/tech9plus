@@ -40,7 +40,7 @@ const About = () => {
           <div className={`relative transition-all duration-1000 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
             <div className="relative z-10 rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
               <img
-                src="/fotos/about-workshop.jpg"
+                src="fotos/about-workshop.jpg"
                 alt="Workshop Tech 9+"
                 className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
               />
