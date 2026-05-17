@@ -53,7 +53,6 @@ const Footer = () => {
               <div className="w-12 h-12 rounded-lg overflow-hidden flex items-center justify-center">
                 <img src="fotos/logo.jpg" alt="Tech 9+" className="w-full h-full object-contain" />
               </div>
-              <span className="text-2xl font-bold tracking-tighter text-gradient">Tech 9+</span>
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6 max-w-sm">
               {language === 'pt' 
